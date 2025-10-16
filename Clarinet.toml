@@ -1,0 +1,33 @@
+[project]
+name = 'bee-chain'
+description = ''
+authors = []
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.hive-registry]
+path = 'contracts/hive-registry.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.honey-marketplace]
+path = 'contracts/honey-marketplace.clar'
+clarity_version = 3
+epoch = 'latest'
+
+[contracts.honey-traceability]
+path = 'contracts/honey-traceability.clar'
+clarity_version = 3
+epoch = '3.2'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
